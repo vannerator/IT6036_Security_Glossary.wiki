@@ -5,4 +5,5 @@ For example, a network manager can create user groups for users with the same pr
 
 
 Comment from James:
+
 Authorisation is inextricably tied to authentication. If a system cannot verify the identity of a user, they cannot be properly authorised. See wiki entry on authentication.
