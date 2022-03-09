@@ -3,4 +3,4 @@ The attack surface of an organisation or system is the combined number of attack
 
 Kishori's Comments-
 
-Physical attack surfaces comprise all endpoint devices, such as desktop systems, laptops, mobile devices and USB ports. 
+Common attack vectors include malware, viruses, email attachments, web pages, pop-ups, instant messages, text messages, and social engineering.
