@@ -4,6 +4,7 @@ Encryption is the process of transforming data using a variety of mathematical t
 
 
 
+
 Kishori's Comments-
 
 Encryption is great for when data is in storage or in transit.
